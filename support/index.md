@@ -38,7 +38,7 @@ Birches works with VoiceOver (double-tap the stand to play with direct touch), D
 
 ## Privacy
 
-Birches has no accounts, ads or tracking. See the [privacy policy](https://notaurologist.github.io/birches-site/privacy/).
+Birches has no accounts, ads or tracking. See the [privacy policy](https://jasonlemoine.com/birches-site/privacy/).
 
 ## Contact
 
