@@ -1,0 +1,4 @@
+title: Birches
+description: A quiet game based on Robert Frost's poem "Birches".
+markdown: kramdown
+exclude: [README.md]

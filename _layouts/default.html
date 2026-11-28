@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}Birches</title>
+<style>
+  :root { --bg: #f7f5f0; --text: #2b2a27; --muted: #6b6860; --link: #3d5a40; --rule: #ddd8cc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1d1b; --text: #e6e3dc; --muted: #a29e94; --link: #a9c7a4; --rule: #3a3a36; }
+  }
+  body { background: var(--bg); color: var(--text); margin: 0;
+    font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  nav { font-size: 0.95rem; color: var(--muted); margin-bottom: 2rem; }
+  nav a { margin-right: 1rem; }
+  a { color: var(--link); }
+  h1 { font-weight: normal; font-size: 2rem; margin: 0 0 1rem; }
+  h2 { font-weight: normal; font-size: 1.3rem; margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="{{ '/' | relative_url }}">Birches</a><a href="{{ '/support/' | relative_url }}">Support</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></nav>
+{{ content }}
+</main>
+</body>
+</html>
