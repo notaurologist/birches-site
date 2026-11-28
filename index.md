@@ -8,3 +8,4 @@ Climb a birch, keep your balance near the top, then kick out and ride it down to
 
 - [Support](support/)
 - [Privacy policy](privacy/)
+- [Sound recordings](sounds/)
